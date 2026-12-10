@@ -86,6 +86,19 @@
     rtkit.enable = true;
   };
 
+
+  xdg.portal = {
+    enable = true;
+    extraPortals = with pkgs; [ xdg-desktop-portal-gnome xdg-desktop-portal-gtk ];
+    config.niri = {
+      default = [ "gnome" "gtk" ];
+      "org.freedesktop.impl.portal.FileChooser" = [ "gnome" ];
+    };
+  };
+
+  environment.sessionVariables.QT_QPA_PLATFORMTHEME = "xdgdesktopportal";
+
+
   environment.systemPackages = with pkgs; [
     neovim
     git

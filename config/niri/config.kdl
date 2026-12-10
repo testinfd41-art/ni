@@ -90,6 +90,7 @@ layout {
     background-color "transparent"
 }
 spawn-at-startup "noctalia"
+spawn-at-startup "nautilus" "--gapplication-service"
 spawn-at-startup "systemctl" "--user" "import-environment" "WAYLAND_DISPLAY" "XDG_CURRENT_DESKTOP"
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 animations {
