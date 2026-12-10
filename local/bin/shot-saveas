@@ -1,0 +1,6 @@
+#!/bin/sh
+src="$NOCTALIA_SCREENSHOT_PATH"
+dest=$(zenity --file-selection --save --confirm-overwrite \
+  --title="Save screenshot" \
+  --filename="$HOME/Pictures/$(basename "$src")")
+[ -n "$dest" ] && mv "$src" "$dest"

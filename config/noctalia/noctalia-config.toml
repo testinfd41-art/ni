@@ -1,0 +1,6 @@
+[shell.screenshot]
+directory = "/tmp/noctalia-screenshots"
+save_to_file = true
+copy_to_clipboard = true
+pipe_to_command = true
+pipe_command = "/home/chris/.local/bin/shot-saveas"
